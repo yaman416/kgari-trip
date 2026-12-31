@@ -1,1 +1,3 @@
-# kgari-trip
+# Trip app
+
+Offline trip companion.
